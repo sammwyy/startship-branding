@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Startship branding manifest",
+  "type": "object",
+  "required": ["version", "tokens", "assets"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "const": "./manifest.schema.json" },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "tokens": {
+      "type": "object",
+      "required": ["lime", "ink", "white", "lime-on-light"],
+      "propertyNames": { "$ref": "#/$defs/id" },
+      "additionalProperties": { "type": "string", "pattern": "^#[0-9A-F]{6}$" }
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/asset" }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "dimensions": {
+      "type": "object",
+      "required": ["width", "height"],
+      "additionalProperties": false,
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": ["id", "path", "format", "size", "colorMode", "intendedUse"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "path": {
+          "type": "string",
+          "pattern": "^assets/([a-z0-9]+(-[a-z0-9]+)*/)*[a-z0-9]+(-[a-z0-9]+)*\\.[a-z]+$"
+        },
+        "format": { "enum": ["svg", "png", "jpg", "webp", "ico", "css", "webmanifest"] },
+        "size": {},
+        "colorMode": { "enum": ["fixed", "currentColor"] },
+        "intendedUse": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "format": { "enum": ["css", "webmanifest"] } } },
+          "then": { "properties": { "size": { "type": "null" } } },
+          "else": { "properties": { "size": { "$ref": "#/$defs/dimensions" } } }
+        },
+        {
+          "if": { "properties": { "colorMode": { "const": "currentColor" } } },
+          "then": { "properties": { "format": { "const": "svg" } } }
+        }
+      ]
+    }
+  }
+}

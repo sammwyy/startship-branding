@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Startship">
+<title>Startship</title>
+<rect x="0" y="0" width="512" height="512" rx="112" fill="#BEF264"/>
+<g transform="translate(79.0 100.39560439560441) scale(0.972527472527)" shape-rendering="crispEdges" fill="#0D1112">
+  <path d="M149 0h66v43h-66z M111 43h142v38h-142z M111 81h38v39h-38z M215 81h38v39h-38z M74 120h75v39h-75z M215 120h75v39h-75z M37 159h112v38h-112z M215 159h112v38h-112z M0 197h74v39h-74z M149 197h66v39h-66z M290 197h74v39h-74z M0 236h37v38h-37z M149 236h66v38h-66z M327 236h37v38h-37z"/>
+  <path fill-opacity="0.367691" d="M74 81h37v39h-37z M253 81h37v39h-37z M74 197h37v39h-37z M253 197h37v39h-37z M37 236h37v38h-37z M290 236h37v38h-37z M158 274h48v46h-48z"/>
+</g>
+</svg>
