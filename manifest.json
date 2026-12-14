@@ -1,0 +1,468 @@
+{
+  "$schema": "./manifest.schema.json",
+  "version": "1.0.0",
+  "tokens": {
+    "lime": "#BEF264",
+    "ink": "#0D1112",
+    "white": "#FFFFFF",
+    "lime-on-light": "#4D7C0F"
+  },
+  "assets": [
+    {
+      "id": "branding-jpg",
+      "path": "assets/branding.jpg",
+      "format": "jpg",
+      "size": { "width": 1600, "height": 1000 },
+      "colorMode": "fixed",
+      "intendedUse": "Brand reference board"
+    },
+    {
+      "id": "branding-png",
+      "path": "assets/branding.png",
+      "format": "png",
+      "size": { "width": 1600, "height": 1000 },
+      "colorMode": "fixed",
+      "intendedUse": "Brand reference board"
+    },
+    {
+      "id": "favicon-android-chrome-192x192-png",
+      "path": "assets/favicon/android-chrome-192x192.png",
+      "format": "png",
+      "size": { "width": 192, "height": 192 },
+      "colorMode": "fixed",
+      "intendedUse": "Web app install icon"
+    },
+    {
+      "id": "favicon-android-chrome-512x512-png",
+      "path": "assets/favicon/android-chrome-512x512.png",
+      "format": "png",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Web app install icon"
+    },
+    {
+      "id": "favicon-apple-touch-icon-png",
+      "path": "assets/favicon/apple-touch-icon.png",
+      "format": "png",
+      "size": { "width": 180, "height": 180 },
+      "colorMode": "fixed",
+      "intendedUse": "Apple home-screen icon"
+    },
+    {
+      "id": "favicon-favicon-16x16-png",
+      "path": "assets/favicon/favicon-16x16.png",
+      "format": "png",
+      "size": { "width": 16, "height": 16 },
+      "colorMode": "fixed",
+      "intendedUse": "Browser tab icon"
+    },
+    {
+      "id": "favicon-favicon-32x32-png",
+      "path": "assets/favicon/favicon-32x32.png",
+      "format": "png",
+      "size": { "width": 32, "height": 32 },
+      "colorMode": "fixed",
+      "intendedUse": "Browser tab icon"
+    },
+    {
+      "id": "favicon-favicon-48x48-png",
+      "path": "assets/favicon/favicon-48x48.png",
+      "format": "png",
+      "size": { "width": 48, "height": 48 },
+      "colorMode": "fixed",
+      "intendedUse": "Browser tab icon"
+    },
+    {
+      "id": "favicon-favicon-ico",
+      "path": "assets/favicon/favicon.ico",
+      "format": "ico",
+      "size": { "width": 48, "height": 48 },
+      "colorMode": "fixed",
+      "intendedUse": "Browser tab icon"
+    },
+    {
+      "id": "favicon-favicon-svg",
+      "path": "assets/favicon/favicon.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Browser tab icon"
+    },
+    {
+      "id": "favicon-maskable-512x512-png",
+      "path": "assets/favicon/maskable-512x512.png",
+      "format": "png",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Maskable web app icon"
+    },
+    {
+      "id": "favicon-site-webmanifest",
+      "path": "assets/favicon/site.webmanifest",
+      "format": "webmanifest",
+      "size": null,
+      "colorMode": "fixed",
+      "intendedUse": "Web app install metadata"
+    },
+    {
+      "id": "jpg-app-icon-dark",
+      "path": "assets/jpg/app-icon-dark.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on an ink background"
+    },
+    {
+      "id": "jpg-app-icon-lime",
+      "path": "assets/jpg/app-icon-lime.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on a lime background"
+    },
+    {
+      "id": "jpg-logo-brand",
+      "path": "assets/jpg/logo-brand.jpg",
+      "format": "jpg",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket and white wordmark for dark brand surfaces"
+    },
+    {
+      "id": "jpg-logo-on-dark",
+      "path": "assets/jpg/logo-on-dark.jpg",
+      "format": "jpg",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for dark backgrounds"
+    },
+    {
+      "id": "jpg-logo-on-light",
+      "path": "assets/jpg/logo-on-light.jpg",
+      "format": "jpg",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for light backgrounds"
+    },
+    {
+      "id": "jpg-mark-brand",
+      "path": "assets/jpg/mark-brand.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket mark for dark brand surfaces"
+    },
+    {
+      "id": "jpg-mark-on-dark",
+      "path": "assets/jpg/mark-on-dark.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for dark backgrounds"
+    },
+    {
+      "id": "jpg-mark-on-light",
+      "path": "assets/jpg/mark-on-light.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for light backgrounds"
+    },
+    {
+      "id": "png-app-icon-dark",
+      "path": "assets/png/app-icon-dark.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on an ink background"
+    },
+    {
+      "id": "png-app-icon-lime",
+      "path": "assets/png/app-icon-lime.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on a lime background"
+    },
+    {
+      "id": "png-logo-brand",
+      "path": "assets/png/logo-brand.png",
+      "format": "png",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket and white wordmark for dark brand surfaces"
+    },
+    {
+      "id": "png-logo-on-dark",
+      "path": "assets/png/logo-on-dark.png",
+      "format": "png",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for dark backgrounds"
+    },
+    {
+      "id": "png-logo-on-light",
+      "path": "assets/png/logo-on-light.png",
+      "format": "png",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for light backgrounds"
+    },
+    {
+      "id": "png-mark-brand",
+      "path": "assets/png/mark-brand.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket mark for dark brand surfaces"
+    },
+    {
+      "id": "png-mark-on-dark",
+      "path": "assets/png/mark-on-dark.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for dark backgrounds"
+    },
+    {
+      "id": "png-mark-on-light",
+      "path": "assets/png/mark-on-light.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for light backgrounds"
+    },
+    {
+      "id": "social-avatar-jpg",
+      "path": "assets/social/avatar.jpg",
+      "format": "jpg",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Social profile avatar"
+    },
+    {
+      "id": "social-avatar-png",
+      "path": "assets/social/avatar.png",
+      "format": "png",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Social profile avatar"
+    },
+    {
+      "id": "social-avatar-webp",
+      "path": "assets/social/avatar.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Social profile avatar"
+    },
+    {
+      "id": "social-github-social-preview-jpg",
+      "path": "assets/social/github-social-preview.jpg",
+      "format": "jpg",
+      "size": { "width": 1280, "height": 640 },
+      "colorMode": "fixed",
+      "intendedUse": "GitHub repository social preview"
+    },
+    {
+      "id": "social-github-social-preview-png",
+      "path": "assets/social/github-social-preview.png",
+      "format": "png",
+      "size": { "width": 1280, "height": 640 },
+      "colorMode": "fixed",
+      "intendedUse": "GitHub repository social preview"
+    },
+    {
+      "id": "social-github-social-preview-webp",
+      "path": "assets/social/github-social-preview.webp",
+      "format": "webp",
+      "size": { "width": 1280, "height": 640 },
+      "colorMode": "fixed",
+      "intendedUse": "GitHub repository social preview"
+    },
+    {
+      "id": "social-og-image-jpg",
+      "path": "assets/social/og-image.jpg",
+      "format": "jpg",
+      "size": { "width": 1200, "height": 630 },
+      "colorMode": "fixed",
+      "intendedUse": "Open Graph sharing image"
+    },
+    {
+      "id": "social-og-image-png",
+      "path": "assets/social/og-image.png",
+      "format": "png",
+      "size": { "width": 1200, "height": 630 },
+      "colorMode": "fixed",
+      "intendedUse": "Open Graph sharing image"
+    },
+    {
+      "id": "social-og-image-webp",
+      "path": "assets/social/og-image.webp",
+      "format": "webp",
+      "size": { "width": 1200, "height": 630 },
+      "colorMode": "fixed",
+      "intendedUse": "Open Graph sharing image"
+    },
+    {
+      "id": "svg-app-icon-dark",
+      "path": "assets/svg/app-icon-dark.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on an ink background"
+    },
+    {
+      "id": "svg-app-icon-lime",
+      "path": "assets/svg/app-icon-lime.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on a lime background"
+    },
+    {
+      "id": "svg-favicon-small",
+      "path": "assets/svg/favicon-small.svg",
+      "format": "svg",
+      "size": { "width": 16, "height": 16 },
+      "colorMode": "fixed",
+      "intendedUse": "Pixel-aligned SVG icon for 16-pixel surfaces"
+    },
+    {
+      "id": "svg-logo-brand",
+      "path": "assets/svg/logo-brand.svg",
+      "format": "svg",
+      "size": { "width": 709, "height": 160 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket and white wordmark for dark brand surfaces"
+    },
+    {
+      "id": "svg-logo-currentcolor",
+      "path": "assets/svg/logo-currentcolor.svg",
+      "format": "svg",
+      "size": { "width": 709, "height": 160 },
+      "colorMode": "currentColor",
+      "intendedUse": "Inline logo that inherits the theme text color"
+    },
+    {
+      "id": "svg-logo-on-dark",
+      "path": "assets/svg/logo-on-dark.svg",
+      "format": "svg",
+      "size": { "width": 709, "height": 160 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for dark backgrounds"
+    },
+    {
+      "id": "svg-logo-on-light",
+      "path": "assets/svg/logo-on-light.svg",
+      "format": "svg",
+      "size": { "width": 709, "height": 160 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for light backgrounds"
+    },
+    {
+      "id": "svg-mark-brand",
+      "path": "assets/svg/mark-brand.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket mark for dark brand surfaces"
+    },
+    {
+      "id": "svg-mark-currentcolor",
+      "path": "assets/svg/mark-currentcolor.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "currentColor",
+      "intendedUse": "Inline rocket mark that inherits the theme text color"
+    },
+    {
+      "id": "svg-mark-on-dark",
+      "path": "assets/svg/mark-on-dark.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for dark backgrounds"
+    },
+    {
+      "id": "svg-mark-on-light",
+      "path": "assets/svg/mark-on-light.svg",
+      "format": "svg",
+      "size": { "width": 512, "height": 512 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for light backgrounds"
+    },
+    {
+      "id": "tokens-css",
+      "path": "assets/tokens.css",
+      "format": "css",
+      "size": null,
+      "colorMode": "fixed",
+      "intendedUse": "CSS custom properties for the brand palette"
+    },
+    {
+      "id": "webp-app-icon-dark",
+      "path": "assets/webp/app-icon-dark.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on an ink background"
+    },
+    {
+      "id": "webp-app-icon-lime",
+      "path": "assets/webp/app-icon-lime.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "App icon on a lime background"
+    },
+    {
+      "id": "webp-logo-brand",
+      "path": "assets/webp/logo-brand.webp",
+      "format": "webp",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket and white wordmark for dark brand surfaces"
+    },
+    {
+      "id": "webp-logo-on-dark",
+      "path": "assets/webp/logo-on-dark.webp",
+      "format": "webp",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for dark backgrounds"
+    },
+    {
+      "id": "webp-logo-on-light",
+      "path": "assets/webp/logo-on-light.webp",
+      "format": "webp",
+      "size": { "width": 2000, "height": 451 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome logo for light backgrounds"
+    },
+    {
+      "id": "webp-mark-brand",
+      "path": "assets/webp/mark-brand.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Lime rocket mark for dark brand surfaces"
+    },
+    {
+      "id": "webp-mark-on-dark",
+      "path": "assets/webp/mark-on-dark.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for dark backgrounds"
+    },
+    {
+      "id": "webp-mark-on-light",
+      "path": "assets/webp/mark-on-light.webp",
+      "format": "webp",
+      "size": { "width": 1024, "height": 1024 },
+      "colorMode": "fixed",
+      "intendedUse": "Monochrome rocket mark for light backgrounds"
+    }
+  ]
+}
